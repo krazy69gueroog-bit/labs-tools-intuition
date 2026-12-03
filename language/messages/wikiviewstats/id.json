@@ -1,8 +1,10 @@
 {
 	"@metadata": {
 		"authors": [
+			"Bennylin",
 			"C5st4wr6ch",
 			"Hidayatsrf",
+			"Penyuwangi",
 			"Veracious",
 			"William Surya Permana"
 		]
@@ -54,7 +56,7 @@
 	"first": "pertama",
 	"last": "terakhir",
 	"total": "total",
-	"deleted": "telah dihapus",
+	"deleted": "dihapus",
 	"inPeriod": "dalam periode",
 	"links": "Pranala",
 	"out": "keluar",
@@ -88,7 +90,7 @@
 	"tryAgain": "Coba lagi di basis data utama",
 	"optInOAuth": "Alternatifnya, Anda dapat masuk dengan OAuth Wikimedia",
 	"onlyOwnCreatedPages": "tampilkan hanya halaman yang telah saya buat",
-	"namespaces": "ruangnama",
+	"namespaces": "ruang nama",
 	"comparisonOfPages": "perbandingan beberapa halaman",
 	"historyDataCatchup": "Pemberitahuan: data riwayat sedang dalam proses pemuatan",
 	"selectCategory": "Pilih kategori Anda dari menu kiri",
@@ -112,7 +114,7 @@
 	"removeFromWorklist": "hapus dari daftar kerja",
 	"projectPages": "Halaman proyek",
 	"backToTop": "kembali ke paling atas",
-	"rankLocal": "Peringkat (lokal)",
+	"rankLocal": "Peringkat (lokal) dalam",
 	"winningArticles": "Artikel pemenang",
 	"numPageWatchers": "Jumlah pemantau halaman",
 	"linkStats": "Pranala ke statistik halaman",

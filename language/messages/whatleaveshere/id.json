@@ -1,11 +1,13 @@
 {
 	"@metadata": {
 		"authors": [
+			"Bayahiu",
+			"Bennylin",
 			"Hidayatsrf"
 		]
 	},
 	"label-page": "Halaman",
-	"label-namespace": "Ruangnama",
+	"label-namespace": "Ruang nama",
 	"label-limit": "Batas",
 	"namespacesall": "Semua",
 	"button-submit": "Ke",
@@ -13,7 +15,7 @@
 	"isfile": "Pranala berkas",
 	"linksearch": "PencarianPranala",
 	"section-links": "Pranala",
-	"section-iwlinks": "Pranala interwiki",
+	"section-iwlinks": "Pranala antarwiki",
 	"section-extlinks": "Pranala luar",
 	"section-categories": "Kategori"
 }
